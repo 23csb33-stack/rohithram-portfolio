@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rohithram J | Model Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #0f0f0f;
+            color: white;
+        }
+
+        /* HEADER */
+        header {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(135deg, #ff00cc, #3333ff, #00ffff);
+            background-size: 300% 300%;
+            animation: gradientMove 8s ease infinite;
+        }
+
+        @keyframes gradientMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        header h1 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 70px;
+            letter-spacing: 5px;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 22px;
+            font-weight: 300;
+            margin-top: 10px;
+        }
+
+        /* ABOUT */
+        .about {
+            padding: 80px 20px;
+            text-align: center;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .about h2 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 40px;
+            letter-spacing: 3px;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            font-size: 18px;
+            line-height: 1.6;
+            color: #cccccc;
+        }
+
+        /* MODEL STATS */
+        .stats {
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            font-size: 18px;
+            font-weight: 600;
+            color: #00ffff;
+        }
+
+        .stats div {
+            background: #1a1a1a;
+            padding: 15px 25px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0,255,255,0.3);
+        }
+
+        /* GALLERY */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 60px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 20px;
+            transition: 0.4s;
+            box-shadow: 0 0 25px rgba(255, 0, 255, 0.4);
+        }
+
+        .gallery img:hover {
+            transform: scale(1.07);
+            box-shadow: 0 0 40px rgba(0, 255, 255, 0.8);
+        }
+
+        /* CONTACT */
+        .contact {
+            text-align: center;
+            padding: 80px 20px;
+            background: #111;
+        }
+
+        .contact h2 {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: 40px;
+            letter-spacing: 3px;
+            margin-bottom: 20px;
+        }
+
+        .contact p {
+            font-size: 18px;
+            margin: 12px 0;
+        }
+
+        .contact a {
+            color: #00ffff;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact a:hover {
+            color: #ff00cc;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 25px;
+            background-color: black;
+            font-size: 14px;
+            color: #888;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 45px;
+            }
+
+            .gallery {
+                padding: 30px;
+            }
+
+            .gallery img {
+                height: 350px;
+            }
+
+            .stats {
+                gap: 20px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>ROHITHRAM J</h1>
+    <p>Model • Fashion • Lifestyle</p>
+</header>
+
+<section class="about">
+    <h2>ABOUT ME</h2>
+    <p>
+    Passionate and dedicated aspiring model with strong screen presence 
+    and natural confidence. Actively building my portfolio and open to 
+    fashion shoots, collaborations, and brand campaigns.
+</p>
+
+
+    <div class="stats">
+        <div>Height: 174 cm</div>
+        <div>Weight: 74 kg</div>
+    </div>
+</section>
+
+<section class="gallery">
+    <img src="image1.jpg" alt="Rohithram Model Image 1">
+    <img src="image2.jpg" alt="Rohithram Model Image 2">
+</section>
+
+<section class="contact">
+    <h2>CONTACT</h2>
+    <p>Email: jrohithram@gmail.com</p>
+    <p>Mobile: +91 9025516511</p>
+    <p>Instagram: 
+        <a href="https://instagram.com/r_x_m_007" target="_blank">
+            @r_x_m_007
+        </a>
+    </p>
+</section>
+
+<footer>
+    © 2026 Rohithram J | All Rights Reserved
+</footer>
+
+</body>
+</html>
